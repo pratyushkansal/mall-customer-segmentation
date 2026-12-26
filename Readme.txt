@@ -62,21 +62,21 @@ These interpretations are based on the average income and spending score of each
 ## Project Structure
 
 ```text
-mall_customer_segmentation/
+Mall_Customer_Segmentation_Deliverables/
 │
 ├── data/
 │   └── Mall_Customers.csv
 │
-├── notebooks/
-│   └── Mall_Customer_Segmentation.ipynb
-│
-├── reports/
-│   └── Mall_Customer_Segmentation_Report.md
-│
 ├── figures/
-│   └── Generated visualisations can be stored here
+│   └── Generated visualisations
 │
-└── README.md
+├── Mall_Customer_Segmentation.ipynb
+├── Mall_Customer_Segmentation_Project_Report.docx
+├── Mall_Customers.csv
+├── README.md
+├── Readme.txt
+├── requirements.txt
+└── .gitignore
 ```
 
 ## How to Run
@@ -95,7 +95,7 @@ pip install pandas numpy matplotlib seaborn scikit-learn scipy jupyter
 jupyter notebook
 ```
 
-5. Open `notebooks/Mall_Customer_Segmentation.ipynb`.
+5. Open `Mall_Customer_Segmentation.ipynb`.
 6. Run all cells from top to bottom.
 
 ## Technologies Used
